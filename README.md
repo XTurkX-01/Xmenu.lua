@@ -1,2 +1,0 @@
-# Xmenu.lua
-.lua
